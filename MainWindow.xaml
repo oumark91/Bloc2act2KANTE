@@ -1,0 +1,26 @@
+﻿<Window x:Class="Bloc2act2KANTE.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Bloc2act2KANTE"
+        mc:Ignorable="d"
+        Title="Gestion du personnel" Height="450" Width="800">
+    <Grid>
+        <Menu HorizontalAlignment="Stretch" Height="NaN" Margin="0,0,0,0" VerticalAlignment="Stretch" Width="NaN">
+            <MenuItem Header="salariés" Click="MenuItem_Click_1">
+                <MenuItem x:Name="MListeSalaries" Header="liste salarié" Click="MListeSalaries_Click"/>
+                <MenuItem x:Name="MListeSalaries1" Header="ajouté un salarié" Click="MListeSalaries1_Click"/>
+                <MenuItem x:Name="MlistePS" Header="liste de salarié par service" Click="MlistePS_Click"/>
+            </MenuItem>
+            <MenuItem Header="Services">
+                <MenuItem x:Name="MListeServices" Header="listes services" Click="MListeServices_Click"/>
+            </MenuItem>
+            <MenuItem Header="Enfants">
+                <MenuItem x:Name="MlisteEnfant" Header="listes enfants" Click="MlisteEnfant_Click"/>
+            </MenuItem>
+            <MenuItem Header="Quitter" Click="MenuItem_Click"/>
+        </Menu>
+
+    </Grid>
+</Window>

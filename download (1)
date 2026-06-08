@@ -1,0 +1,206 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|c:\\users\\oumar\\onedrive\\bureau\\bloc2act2kante\\bloc2act2kante\\enfants.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|solutionrelative:bloc2act2kante\\enfants.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\bloc2act2kante\\enfants.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|solutionrelative:bloc2act2kante\\enfants.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|c:\\users\\oumar\\onedrive\\bureau\\bloc2act2kante\\bloc2act2kante\\services.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|solutionrelative:bloc2act2kante\\services.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\bloc2act2kante\\services.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|solutionrelative:bloc2act2kante\\services.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|c:\\users\\oumar\\onedrive\\bureau\\bloc2act2kante\\bloc2act2kante\\salaireservice1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|solutionrelative:bloc2act2kante\\salaireservice1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|c:\\users\\oumar\\onedrive\\bureau\\bloc2act2kante\\bloc2act2kante\\salariesparservice.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|solutionrelative:bloc2act2kante\\salariesparservice.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\bloc2act2kante\\salaireservice1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|solutionrelative:bloc2act2kante\\salaireservice1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\bloc2act2kante\\salariesparservice.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|solutionrelative:bloc2act2kante\\salariesparservice.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|c:\\users\\oumar\\onedrive\\bureau\\bloc2act2kante\\bloc2act2kante\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|solutionrelative:bloc2act2kante\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|c:\\users\\oumar\\onedrive\\bureau\\bloc2act2kante\\bloc2act2kante\\salaries.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|solutionrelative:bloc2act2kante\\salaries.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\Salaries.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{F583A754-5897-4DA5-B51F-BB86C8D87E3A}|Bloc2act2KANTE\\Bloc2act2KANTE.csproj|solutionrelative:Bloc2act2KANTE\\Salaries.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Enfants.xaml",
+              "DocumentMoniker": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\Enfants.xaml",
+              "RelativeDocumentMoniker": "Bloc2act2KANTE\\Enfants.xaml",
+              "ToolTip": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\Enfants.xaml",
+              "RelativeToolTip": "Bloc2act2KANTE\\Enfants.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-05T14:53:08.491Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SalariesParService.xaml",
+              "DocumentMoniker": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\SalariesParService.xaml",
+              "RelativeDocumentMoniker": "Bloc2act2KANTE\\SalariesParService.xaml",
+              "ToolTip": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\SalariesParService.xaml",
+              "RelativeToolTip": "Bloc2act2KANTE\\SalariesParService.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-04T16:04:43.626Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Services.xaml",
+              "DocumentMoniker": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\Services.xaml",
+              "RelativeDocumentMoniker": "Bloc2act2KANTE\\Services.xaml",
+              "ToolTip": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\Services.xaml",
+              "RelativeToolTip": "Bloc2act2KANTE\\Services.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-04T16:04:45.494Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "SalaireService1.xaml",
+              "DocumentMoniker": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\SalaireService1.xaml",
+              "RelativeDocumentMoniker": "Bloc2act2KANTE\\SalaireService1.xaml",
+              "ToolTip": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\SalaireService1.xaml",
+              "RelativeToolTip": "Bloc2act2KANTE\\SalaireService1.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-04T16:04:29.493Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Salaries.xaml",
+              "DocumentMoniker": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\Salaries.xaml",
+              "RelativeDocumentMoniker": "Bloc2act2KANTE\\Salaries.xaml",
+              "ToolTip": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\Salaries.xaml",
+              "RelativeToolTip": "Bloc2act2KANTE\\Salaries.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-09-08T10:21:52.039Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Services.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\Services.xaml.cs",
+              "RelativeDocumentMoniker": "Bloc2act2KANTE\\Services.xaml.cs",
+              "ToolTip": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\Services.xaml.cs",
+              "RelativeToolTip": "Bloc2act2KANTE\\Services.xaml.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAA6wHkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T18:23:52.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SalariesParService.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\SalariesParService.xaml.cs",
+              "RelativeDocumentMoniker": "Bloc2act2KANTE\\SalariesParService.xaml.cs",
+              "ToolTip": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\SalariesParService.xaml.cs",
+              "RelativeToolTip": "Bloc2act2KANTE\\SalariesParService.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAQwCgAAABgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T17:18:29.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Enfants.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\Enfants.xaml.cs",
+              "RelativeDocumentMoniker": "Bloc2act2KANTE\\Enfants.xaml.cs",
+              "ToolTip": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\Enfants.xaml.cs",
+              "RelativeToolTip": "Bloc2act2KANTE\\Enfants.xaml.cs",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAowFUAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T16:53:34.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SalaireService1.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\SalaireService1.xaml.cs",
+              "RelativeDocumentMoniker": "Bloc2act2KANTE\\SalaireService1.xaml.cs",
+              "ToolTip": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\SalaireService1.xaml.cs",
+              "RelativeToolTip": "Bloc2act2KANTE\\SalaireService1.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAI4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T17:22:01.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Bloc2act2KANTE\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\MainWindow.xaml",
+              "RelativeToolTip": "Bloc2act2KANTE\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-04T17:23:53.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Salaries.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\Salaries.xaml.cs",
+              "RelativeDocumentMoniker": "Bloc2act2KANTE\\Salaries.xaml.cs",
+              "ToolTip": "C:\\Users\\oumar\\OneDrive\\Bureau\\Bloc2act2KANTE\\Bloc2act2KANTE\\Salaries.xaml.cs",
+              "RelativeToolTip": "Bloc2act2KANTE\\Salaries.xaml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAA4wC0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-04T17:20:42.839Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

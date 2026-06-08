@@ -1,0 +1,28 @@
+﻿<Window x:Class="Bloc2act2KANTE.Services"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Bloc2act2KANTE"
+        mc:Ignorable="d"
+        Title="Services" Height="450" Width="800" Loaded="Window_Loaded">
+    <Grid>
+        <StackPanel  Orientation="Horizontal" Margin="265,69,0,285" HorizontalAlignment="Left" Width="410" >
+            <Button x:Name="BtnPE" Content="|&lt;" Height="45" Width="45" HorizontalAlignment="Left" Click="BtnPE_Click"/>
+            <Button x:Name="BtnP" Content="&lt;" Height="45" Width="45" HorizontalAlignment="Left" Click="BtnP_Click"/>
+            <TextBox x:Name="TbxEleAc" TextWrapping="Wrap" Width="90" Height="45"/>
+            <Button x:Name="BtnSui" Content="&gt;" Height="45" Width="46" Click="BtnSui_Click"/>
+            <Button x:Name="BtnDE" Content="&gt;|" Height="45" Width="45" Click="BtnDE_Click"/>
+            <Button x:Name="BtnEnrg" Content="Enrg" Height="45" Width="45" Click="BtnEnrg_Click"/>
+            <Button x:Name="BtnPlus" Content="+" Height="45" Width="45" Click="BtnPlus_Click"/>
+
+        </StackPanel>
+        <Label Content="Numéro" HorizontalAlignment="Left" Margin="265,173,0,0" VerticalAlignment="Top"/>
+        <Label Content="Désignation" HorizontalAlignment="Left" Margin="265,242,0,0" VerticalAlignment="Top"/>
+        <Label Content="Type" HorizontalAlignment="Left" Margin="265,298,0,0" VerticalAlignment="Top" Width="73"/>
+        <TextBox x:Name="TbxNum" IsReadOnly="True" HorizontalAlignment="Left" Margin="350,173,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="176" Height="26"/>
+        <TextBox x:Name="TbxDes" HorizontalAlignment="Left" Margin="350,242,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="176" Height="26"/>
+        <TextBox x:Name="TbxType" HorizontalAlignment="Left" Margin="350,298,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120" Height="26"/>
+        <Button x:Name="BtnAjt" Content="Ajouter" HorizontalAlignment="Left" Margin="652,217,0,0" VerticalAlignment="Top" Height="76" Width="102" IsEnabled="False" Click="BtnAjt_Click"/>
+    </Grid>
+</Window>
